@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pulso — O futuro dos eventos</title>
+<meta name="description" content="A tecnologia por trás dos grandes eventos. Ingresso, pagamento e operação num só pulso.">
+<meta name="theme-color" content="#0B0B0B">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip mo" href="#topo">Pular para o conteúdo</a>
+
+<!-- Navegação fixa -->
+<header class="nav" data-nav>
+  <div class="nav__in">
+    <a class="nav__logo" href="#topo" aria-label="Pulso, início"><img src="assets/img/logo-pulso.png" alt="Pulso" width="78" height="26"></a>
+    <button class="nav__toggle mo" type="button" aria-expanded="false" aria-controls="nav-links" data-nav-toggle>Menu</button>
+    <nav class="nav__links" id="nav-links" aria-label="Seções">
+      <a class="mo" href="#manifesto"><span class="tx-gray">02</span>&nbsp;&nbsp;Manifesto</a>
+      <a class="mo" href="#ecossistema"><span class="tx-gray">03</span>&nbsp;&nbsp;Ecossistema</a>
+      <a class="mo" href="#experiencia"><span class="tx-gray">04</span>&nbsp;&nbsp;Experiência</a>
+      <a class="mo" href="#operacao"><span class="tx-gray">05</span>&nbsp;&nbsp;Operação</a>
+    </nav>
+    <span class="nav__status mo tx-gray"><span class="dot"></span>Sistema online</span>
+    <a class="nav__cta cta cta--tech mo" href="#contato">Fale com a gente ↗</a>
+  </div>
+</header>
+
+<main>
+<!-- 01 — Hero -->
+<section id="topo" class="sec sec--dark hero" style="--sh:980">
+  <div class="wrap">
+    <svg class="deco hero__rings" aria-hidden="true" viewBox="0 0 1100 1100" style="--r:-640;--y:-330;--w:1100;--hh:1100">
+      <g fill="none" stroke="currentColor" stroke-width="1">
+        <circle cx="550" cy="550" r="90" opacity=".90"/><circle cx="550" cy="550" r="142" opacity=".82"/><circle cx="550" cy="550" r="194" opacity=".75"/><circle cx="550" cy="550" r="246" opacity=".68"/><circle cx="550" cy="550" r="298" opacity=".60"/><circle cx="550" cy="550" r="350" opacity=".52"/><circle cx="550" cy="550" r="402" opacity=".45"/><circle cx="550" cy="550" r="454" opacity=".38"/><circle cx="550" cy="550" r="506" opacity=".30"/><circle cx="550" cy="550" r="558" opacity=".23"/>
+      </g>
+      <circle cx="550" cy="550" r="64" fill="currentColor"/>
+    </svg>
+
+    <div class="ab hero__meta grid12" style="--x:64;--y:44;--r:64">
+      <span class="mo" style="grid-column:1/3">[ Pulso® ]</span>
+      <span class="mo tx-gray" style="grid-column:3/6">Tecnologia para eventos ao vivo</span>
+      <span class="mo tx-gray" style="grid-column:6/9">Ingressos / Cashless NFC / PDV</span>
+      <span class="mo tx-gray" style="grid-column:9/11">BR — 2026 · v.01</span>
+    </div>
+
+    <h1 class="hero__title">
+      <span class="px ab" style="--x:52;--y:150;--fs:206">O futuro</span>
+      <span class="px ab hero__indent" style="--x:236;--y:322;--fs:206">dos eventos</span>
+      <span class="px ab tx-green" style="--x:36;--y:494;--fs:206">começa aqui.</span>
+    </h1>
+
+    <svg class="deco hero__pulse" aria-hidden="true" viewBox="0 0 1440 160" preserveAspectRatio="none" style="--x:0;--y:690;--w:1440;--hh:160">
+      <polyline class="pulse-base" points="0,81 29,80 58,81 86,90 115,17 144,150 173,56 202,78 230,81 259,81 288,77 317,80 346,78 374,90 403,17 432,150 461,56 490,78 518,80 547,79 576,79 605,82 634,79 662,79 691,90 720,17 749,150 778,56 806,79 835,78 864,79 893,78 922,81 950,78 979,90 1008,17 1037,150 1066,56 1094,82 1123,82 1152,77 1181,80 1210,79 1238,81 1267,90 1296,17 1325,150 1354,56 1382,80 1411,78 1440,79"/>
+      <polyline class="pulse-run" points="0,81 29,80 58,81 86,90 115,17 144,150 173,56 202,78 230,81 259,81 288,77 317,80 346,78 374,90 403,17 432,150 461,56 490,78 518,80 547,79 576,79 605,82 634,79 662,79 691,90 720,17 749,150 778,56 806,79 835,78 864,79 893,78 922,81 950,78 979,90 1008,17 1037,150 1066,56 1094,82 1123,82 1152,77 1181,80 1210,79 1238,81 1267,90 1296,17 1325,150 1354,56 1382,80 1411,78 1440,79"/>
+    </svg>
+
+    <div class="ab hero__lead" style="--x:954.67;--r:64;--b:116">
+      <p class="in">A tecnologia por trás dos grandes eventos. Ingresso, pagamento e operação num só pulso.</p>
+      <div class="tags"><span class="mo tx-gray">→ Ingressos</span><span class="mo tx-gray">→ Cashless</span><span class="mo tx-gray">→ PDV</span><span class="mo tx-gray">→ Gestão</span></div>
+    </div>
+
+    <div class="ab hero__scroll" style="--x:64;--b:120" aria-hidden="true">
+      <span class="hero__scroll-line"></span>
+      <div class="stack-6"><span class="mo">Role ↓</span><span class="mo tx-gray">01 / 06</span></div>
+    </div>
+
+    <span class="ab hero__freq mo tx-green" style="--r:64;--y:330">Freq. 128 bpm</span>
+  </div>
+
+  <!-- Faixa manifesto (marquee) -->
+  <div class="marquee" role="marquee" aria-label="Ninguém vai a um festival para ficar na fila">
+    <div class="marquee__track">
+      <div class="marquee__group"><span>Ninguém vai a um festival para ficar na fila</span><i>●</i><span>Ninguém vai a um festival para ficar na fila</span><i>●</i><span>Ninguém vai a um festival para ficar na fila</span><i>●</i><span>Ninguém vai a um festival para ficar na fila</span><i>●</i><span>Ninguém vai a um festival para ficar na fila</span><i>●</i><span>Ninguém vai a um festival para ficar na fila</span><i>●</i><span>Ninguém vai a um festival para ficar na fila</span><i>●</i><span>Ninguém vai a um festival para ficar na fila</span><i>●</i></div>
+      <div class="marquee__group" aria-hidden="true"><span>Ninguém vai a um festival para ficar na fila</span><i>●</i><span>Ninguém vai a um festival para ficar na fila</span><i>●</i><span>Ninguém vai a um festival para ficar na fila</span><i>●</i><span>Ninguém vai a um festival para ficar na fila</span><i>●</i><span>Ninguém vai a um festival para ficar na fila</span><i>●</i><span>Ninguém vai a um festival para ficar na fila</span><i>●</i><span>Ninguém vai a um festival para ficar na fila</span><i>●</i><span>Ninguém vai a um festival para ficar na fila</span><i>●</i></div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 — Manifesto -->
+<section id="manifesto" class="sec sec--paper manifesto" style="--sh:1320">
+  <div class="wrap">
+    <div class="ab idx idx--dark" style="--x:64;--y:72;--r:64"><span class="mo">02 — Manifesto</span><span class="mo tx-ink2">Pulso / Filosofia</span><span class="mo tx-ink2">p. 02</span></div>
+
+    <figure class="ab manifesto__fig" style="--r:-60;--y:250;--w:620">
+      <img src="assets/img/manifesto-publico.jpg" alt="Público com as mãos para cima sob feixes de luz verde" width="1200" height="1500" loading="lazy" style="--hh:830">
+    </figure>
+    <span class="ab manifesto__cap mo tx-ink2" style="--r:64;--y:1092">Fig. 01 — Pista principal, 01:12</span>
+
+    <h2 class="manifesto__title">
+      <span class="px ab blend" style="--x:52;--y:160;--fs:236">Ninguém</span>
+      <span class="px ab blend manifesto__small" style="--x:560;--y:352;--fs:120">vai a um</span>
+      <span class="px ab" style="--x:44;--y:500;--fs:236"><span class="hl">festival</span></span>
+      <span class="px ab blend manifesto__small" style="--x:150;--y:740;--fs:120">para ficar</span>
+      <span class="px ab blend" style="--x:52;--y:860;--fs:236">na fila.</span>
+    </h2>
+    <span class="ab strike" aria-hidden="true" style="--x:520;--y:945;--w:520;--hh:22"></span>
+
+    <div class="ab manifesto__body" style="--x:64;--y:1130">
+      <p class="in">Tecnologia boa é a que some. Enquanto o público dança, a Pulso cuida do ingresso, do pagamento e do consumo — e quem organiza acompanha tudo ao vivo.</p>
+      <div class="tags"><span class="mo">→ Entrada por QR</span><span class="mo">→ Pagamento na pulseira</span><span class="mo">→ Operação ao vivo</span></div>
+    </div>
+    <aside class="ab manifesto__note" style="--x:640;--y:1138">
+      <span class="mo tx-ink2">Nota do editor</span>
+      <span class="in">A fila é o único momento do evento que ninguém quer lembrar.</span>
+    </aside>
+  </div>
+</section>
+
+<!-- 03 — Ecossistema -->
+<section id="ecossistema" class="sec sec--dark eco" style="--sh:1560">
+  <div class="wrap">
+    <div class="ab idx" style="--x:64;--y:72;--r:64"><span class="mo">03 — Ecossistema</span><span class="mo tx-gray">3 produtos · 1 plataforma</span><span class="mo tx-gray">p. 03</span></div>
+
+    <h2 class="eco__title">
+      <span class="px ab" style="--x:52;--y:150;--fs:128">Um sistema.</span>
+      <span class="px ab" style="--x:420;--y:262;--fs:128">Um evento.</span>
+      <span class="px ab ol" style="--x:150;--y:374;--fs:128">Tudo conectado.</span>
+    </h2>
+
+    <svg class="deco eco__links" aria-hidden="true" viewBox="0 0 1440 1000" style="--x:0;--y:560;--w:1440;--hh:1000">
+      <g stroke="currentColor" stroke-width="1.5" fill="none" stroke-dasharray="6 6">
+        <path d="M760 210 C 840 210, 840 300, 900 300"/><path d="M560 520 C 560 600, 520 620, 520 660"/><path d="M1000 860 C 1080 860, 1120 820, 1120 780"/>
+      </g>
+      <g fill="currentColor"><circle cx="900" cy="300" r="6"/><circle cx="520" cy="660" r="6"/><circle cx="1120" cy="780" r="6"/></g>
+    </svg>
+
+    <!-- 01 Ingressos -->
+    <article class="ab card card--dark" style="--x:64;--y:560;--w:700;--hh:520">
+      <span class="px deco ol card__ghost" aria-hidden="true" style="--x:-14;--y:-40;--fs:400">01</span>
+      <div class="ab card__body" style="--x:40;--y:40;--w:360">
+        <span class="mo tx-green">01 — Ingressos</span>
+        <h3 class="px" style="--fs:84">Ingressos</h3>
+        <p class="in">Venda, emissão e validação. Do primeiro lote à leitura do QR na portaria.</p>
+      </div>
+      <ul class="ab list tx-gray" style="--x:40;--r:300;--b:36">
+        <li class="mo"><span>Venda online</span><span aria-hidden="true">→</span></li>
+        <li class="mo"><span>Lotes e regras</span><span aria-hidden="true">→</span></li>
+        <li class="mo"><span>App da portaria</span><span aria-hidden="true">→</span></li>
+      </ul>
+      <div class="ab card__ticket" style="--r:36;--y:190">
+        <svg aria-hidden="true" class="ticket" viewBox="0 0 230 300" ><rect x="0" y="0" width="230" height="300" fill="#F2F0E9"/><circle cx="0" cy="200" r="12" fill="#121212"/><circle cx="230" cy="200" r="12" fill="#121212"/><line x1="18" y1="200" x2="212" y2="200" stroke="#0B0B0B" stroke-dasharray="4 5"/>
+<text x="18" y="34" font-family="IBM Plex Mono" font-size="10" fill="#0B0B0B" letter-spacing="1">PULSO · INGRESSO</text><text x="18" y="74" font-family="Space Grotesk" font-weight="700" font-size="30" fill="#0B0B0B" letter-spacing="-1.5">PISTA</text>
+<text x="18" y="96" font-family="IBM Plex Mono" font-size="10" fill="#555">[NOME DO EVENTO]</text><text x="18" y="112" font-family="IBM Plex Mono" font-size="10" fill="#555">[DATA] · [HORA]</text>
+<rect x="150" y="70" width="9" height="9" fill="#0B0B0B"/><rect x="200" y="70" width="9" height="9" fill="#0B0B0B"/><rect x="150" y="80" width="9" height="9" fill="#0B0B0B"/><rect x="170" y="80" width="9" height="9" fill="#0B0B0B"/><rect x="190" y="80" width="9" height="9" fill="#0B0B0B"/><rect x="200" y="80" width="9" height="9" fill="#0B0B0B"/><rect x="150" y="90" width="9" height="9" fill="#0B0B0B"/><rect x="180" y="90" width="9" height="9" fill="#0B0B0B"/><rect x="190" y="90" width="9" height="9" fill="#0B0B0B"/><rect x="200" y="90" width="9" height="9" fill="#0B0B0B"/><rect x="150" y="100" width="9" height="9" fill="#0B0B0B"/><rect x="160" y="100" width="9" height="9" fill="#0B0B0B"/><rect x="170" y="100" width="9" height="9" fill="#0B0B0B"/><rect x="180" y="100" width="9" height="9" fill="#0B0B0B"/><rect x="200" y="100" width="9" height="9" fill="#0B0B0B"/><rect x="150" y="110" width="9" height="9" fill="#0B0B0B"/><rect x="170" y="110" width="9" height="9" fill="#0B0B0B"/><rect x="180" y="110" width="9" height="9" fill="#0B0B0B"/><rect x="190" y="110" width="9" height="9" fill="#0B0B0B"/><rect x="160" y="120" width="9" height="9" fill="#0B0B0B"/><rect x="180" y="120" width="9" height="9" fill="#0B0B0B"/><rect x="190" y="120" width="9" height="9" fill="#0B0B0B"/>
+<text x="18" y="236" font-family="IBM Plex Mono" font-size="10" fill="#0B0B0B">PLS-8F3K-21</text><rect x="18" y="250" width="194" height="30" fill="#B6F90A"/><text x="28" y="270" font-family="IBM Plex Mono" font-size="11" fill="#0B0B0B" letter-spacing="1">VÁLIDO ✓</text></svg>
+      </div>
+    </article>
+    <span class="ab eco__label mo tx-green" style="--x:780;--y:752">◉ Mesma conta do cliente</span>
+
+    <!-- 02 Cashless -->
+    <article class="ab card card--green" style="--x:880;--y:740;--w:620;--hh:560">
+      <span class="px deco card__ghost" aria-hidden="true" style="--r:60;--b:-110;--fs:360">02</span>
+      <svg class="deco card__rings" aria-hidden="true" viewBox="0 0 220 220" style="--r:150;--y:170;--w:220;--hh:220">
+        <g fill="none" stroke="currentColor" stroke-width="2"><circle cx="110" cy="110" r="30"/><circle cx="110" cy="110" r="55" opacity=".83"/><circle cx="110" cy="110" r="80" opacity=".67"/><circle cx="110" cy="110" r="105" opacity=".5"/></g>
+        <rect x="92" y="96" width="36" height="28" rx="6" fill="currentColor"/>
+      </svg>
+      <div class="ab card__body" style="--x:40;--y:40;--w:300">
+        <span class="mo">02 — Cashless</span>
+        <h3 class="px" style="--fs:84">Cashless</h3>
+        <p class="in">Pulseiras NFC, carteiras digitais e recargas. Pagar vira um gesto.</p>
+      </div>
+      <ul class="ab list list--ink" style="--x:40;--w:300;--b:180">
+        <li class="mo"><span>Pulseira NFC</span><span aria-hidden="true">◉</span></li>
+        <li class="mo"><span>Recarga Pix</span><span aria-hidden="true">◉</span></li>
+        <li class="mo"><span>Saldo no app</span><span aria-hidden="true">◉</span></li>
+      </ul>
+    </article>
+    <span class="ab eco__label mo tx-green" style="--x:300;--y:1180">◉ Sync em tempo real</span>
+
+    <!-- 03 PDV -->
+    <article class="ab card card--paper" style="--x:300;--y:1220;--w:620;--hh:300">
+      <span class="px deco card__ghost card__ghost--ink" aria-hidden="true" style="--r:-20;--y:-30;--fs:300">03</span>
+      <div class="ab card__body card__body--tight" style="--x:40;--y:36;--w:300">
+        <span class="mo">03 — PDV</span>
+        <h3 class="px" style="--fs:72">PDV</h3>
+        <p class="in">Vendas rápidas, pagamentos e controle operacional para bares, restaurantes e operações.</p>
+      </div>
+      <div class="ab tags mo card__tags" style="--x:40;--b:28"><span>Venda</span><span>Estorno</span><span>Fechamento de caixa</span></div>
+    </article>
+    <span class="ab eco__label mo tx-green" style="--x:1010;--y:1440">◉ Um caixa, um relatório</span>
+  </div>
+</section>
+
+<!-- 04 — Experiência -->
+<section id="experiencia" class="sec sec--dark exp" style="--sh:1520">
+  <div class="wrap">
+    <img class="ab exp__hero" src="assets/img/experiencia-palco.jpg" alt="Palco com lasers verdes sobre o público" width="2000" height="1000" style="--x:-1;--y:0;--w:1442;--hh:700">
+    <div class="deco exp__fade" aria-hidden="true" style="--x:0;--r:0;--y:420;--hh:280"></div>
+    <div class="ab exp__idx" style="--x:64;--y:40;--r:64"><span class="mo">04 — Experiência</span><span class="mo tx-gray">Fig. 02 — Palco principal</span></div>
+
+    <h2 class="exp__title">
+      <span class="px ab" style="--x:44;--y:520;--fs:250">Menos fila.</span>
+      <span class="px ab tx-green" style="--x:84;--y:730;--fs:178">Mais festival.</span>
+    </h2>
+
+    <figure class="ab fig exp__fig1" style="--x:64;--y:980;--w:420">
+      <img src="assets/img/experiencia-nfc.jpg" alt="Pulseira NFC encostando no leitor" width="1000" height="1250" loading="lazy" style="--hh:470">
+      <figcaption class="mo tx-gray"><span>Fig. 03 — Pagamento por aproximação</span><span>NFC</span></figcaption>
+    </figure>
+    <span class="ab exp__rule" aria-hidden="true" style="--x:484;--y:980;--w:56"></span>
+
+    <div class="ab exp__copy" style="--x:540;--y:1010;--w:280">
+      <p class="px exp__quote" style="--fs:44">Entrar, pagar e recarregar num gesto.</p>
+      <p class="in">Sem dinheiro na mão, sem troco, sem voltar para o fim da fila. O público sente a diferença; o organizador vê os números.</p>
+      <span class="mo tx-dim">Imagens ilustrativas — substituir por fotografia do evento</span>
+    </div>
+
+    <figure class="ab fig exp__fig2" style="--x:870;--y:1040;--w:640">
+      <img src="assets/img/experiencia-bar.jpg" alt="Bar com maquininha de pagamento acesa" width="1300" height="950" loading="lazy" style="--hh:400">
+      <figcaption class="mo tx-gray">Fig. 04 — Bar central, PDV 04</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 05 — Operação -->
+<section id="operacao" class="sec sec--dark sec--grid ops" style="--sh:1320">
+  <div class="wrap">
+    <div class="ab idx" style="--x:64;--y:72;--r:64"><span class="mo">05 — Tecnologia e controle</span><span class="mo tx-dim">Dados ilustrativos</span><span class="mo tx-gray">p. 05</span></div>
+
+    <h2 class="ops__title">
+      <span class="px ab" style="--x:52;--y:150;--fs:150">Toda a operação.</span>
+      <span class="px ab tx-green ops__right" style="--r:52;--y:280;--fs:150">Em um só lugar.</span>
+    </h2>
+
+    <div class="ab ops__revenue" style="--x:64;--y:500">
+      <span class="mo tx-green"><span class="dot dot--fast"></span>Faturamento ao vivo · [nome do evento]</span>
+      <span class="ops__amount">R$ 1.284.930</span>
+      <div class="tags tags--wide"><span class="mo tx-gray">Ingressos 41%</span><span class="mo tx-gray">Bares 38%</span><span class="mo tx-gray">Recargas 21%</span></div>
+    </div>
+
+    <figure class="ab chart" style="--x:64;--y:760;--w:820">
+      <figcaption class="chart__head"><span class="mo">Transações por minuto</span><span class="mo tx-gray">Pico 01:12 · 2.318/min</span></figcaption>
+      <svg class="chart__svg" role="img" aria-label="Transações por minuto entre 20:00 e 04:00, com pico às 01:12 de 2.318 por minuto" viewBox="0 0 820 220" preserveAspectRatio="none">
+<rect x="1.0" y="136.5" width="6.5" height="83.5" style="--d:1.57s;--dl:0.40s"/>
+<rect x="9.5" y="134.0" width="6.5" height="86.0" style="--d:1.51s;--dl:0.40s"/>
+<rect x="18.1" y="38.4" width="6.5" height="181.6" style="--d:2.68s;--dl:0.77s"/>
+<rect x="26.6" y="104.2" width="6.5" height="115.8" style="--d:2.26s;--dl:0.28s"/>
+<rect x="35.2" y="99.1" width="6.5" height="120.9" style="--d:1.57s;--dl:0.21s"/>
+<rect x="43.7" y="10.5" width="6.5" height="209.5" style="--d:2.73s;--dl:0.81s"/>
+<rect x="52.2" y="8.2" width="6.5" height="211.8" style="--d:1.71s;--dl:0.31s"/>
+<rect x="60.8" y="19.1" width="6.5" height="200.9" style="--d:2.57s;--dl:0.85s"/>
+<rect x="69.3" y="4.3" width="6.5" height="215.7" style="--d:1.54s;--dl:0.61s"/>
+<rect x="77.9" y="2.8" width="6.5" height="217.2" style="--d:2.21s;--dl:0.18s"/>
+<rect x="86.4" y="21.9" width="6.5" height="198.1" style="--d:1.54s;--dl:0.93s"/>
+<rect x="95.0" y="0.8" width="6.5" height="219.2" style="--d:2.28s;--dl:0.30s"/>
+<rect x="103.5" y="0.2" width="6.5" height="219.8" style="--d:2.32s;--dl:0.88s"/>
+<rect x="112.0" y="0.0" width="6.5" height="220.0" style="--d:2.21s;--dl:0.41s"/>
+<rect x="120.6" y="11.6" width="6.5" height="208.4" style="--d:2.09s;--dl:0.16s"/>
+<rect x="129.1" y="52.8" width="6.5" height="167.2" style="--d:2.70s;--dl:0.04s"/>
+<rect x="137.7" y="91.1" width="6.5" height="128.9" style="--d:2.40s;--dl:0.28s"/>
+<rect x="146.2" y="41.0" width="6.5" height="179.0" style="--d:2.15s;--dl:0.34s"/>
+<rect x="154.8" y="3.9" width="6.5" height="216.1" style="--d:1.71s;--dl:0.41s"/>
+<rect x="163.3" y="100.7" width="6.5" height="119.3" style="--d:2.41s;--dl:0.28s"/>
+<rect x="171.8" y="93.9" width="6.5" height="126.1" style="--d:2.60s;--dl:0.32s"/>
+<rect x="180.4" y="82.1" width="6.5" height="137.9" style="--d:2.85s;--dl:0.10s"/>
+<rect x="188.9" y="150.8" width="6.5" height="69.2" style="--d:1.77s;--dl:0.77s"/>
+<rect x="197.5" y="99.6" width="6.5" height="120.4" style="--d:1.78s;--dl:0.33s"/>
+<rect x="206.0" y="159.8" width="6.5" height="60.2" style="--d:2.13s;--dl:0.04s"/>
+<rect x="214.5" y="113.2" width="6.5" height="106.8" style="--d:2.83s;--dl:0.95s"/>
+<rect x="223.1" y="119.6" width="6.5" height="100.4" style="--d:2.94s;--dl:0.02s"/>
+<rect x="231.6" y="176.0" width="6.5" height="44.0" style="--d:2.95s;--dl:0.78s"/>
+<rect x="240.2" y="170.9" width="6.5" height="49.1" style="--d:2.91s;--dl:0.62s"/>
+<rect x="248.7" y="136.1" width="6.5" height="83.9" style="--d:1.87s;--dl:0.19s"/>
+<rect x="257.2" y="179.3" width="6.5" height="40.7" style="--d:1.62s;--dl:0.38s"/>
+<rect x="265.8" y="132.9" width="6.5" height="87.1" style="--d:1.93s;--dl:0.01s"/>
+<rect x="274.3" y="206.2" width="6.5" height="13.8" style="--d:1.67s;--dl:0.78s"/>
+<rect x="282.9" y="194.7" width="6.5" height="25.3" style="--d:1.86s;--dl:0.10s"/>
+<rect x="291.4" y="138.4" width="6.5" height="81.6" style="--d:2.08s;--dl:0.21s"/>
+<rect x="300.0" y="207.1" width="6.5" height="12.9" style="--d:1.49s;--dl:0.17s"/>
+<rect x="308.5" y="164.0" width="6.5" height="56.0" style="--d:1.64s;--dl:0.04s"/>
+<rect x="317.0" y="177.3" width="6.5" height="42.7" style="--d:1.80s;--dl:1.00s"/>
+<rect x="325.6" y="204.4" width="6.5" height="15.6" style="--d:2.25s;--dl:0.77s"/>
+<rect x="334.1" y="176.0" width="6.5" height="44.0" style="--d:2.98s;--dl:0.48s"/>
+<rect x="342.7" y="184.4" width="6.5" height="35.6" style="--d:2.06s;--dl:0.04s"/>
+<rect x="351.2" y="164.7" width="6.5" height="55.3" style="--d:1.80s;--dl:0.89s"/>
+<rect x="359.8" y="127.4" width="6.5" height="92.6" style="--d:2.20s;--dl:0.03s"/>
+<rect x="368.3" y="165.9" width="6.5" height="54.1" style="--d:1.79s;--dl:0.21s"/>
+<rect x="376.8" y="161.5" width="6.5" height="58.5" style="--d:2.79s;--dl:0.14s"/>
+<rect x="385.4" y="168.9" width="6.5" height="51.1" style="--d:2.88s;--dl:0.57s"/>
+<rect x="393.9" y="93.7" width="6.5" height="126.3" style="--d:2.04s;--dl:0.90s"/>
+<rect x="402.5" y="112.9" width="6.5" height="107.1" style="--d:2.67s;--dl:0.74s"/>
+<rect x="411.0" y="119.2" width="6.5" height="100.8" style="--d:1.55s;--dl:0.21s"/>
+<rect x="419.5" y="88.0" width="6.5" height="132.0" style="--d:2.84s;--dl:0.92s"/>
+<rect x="428.1" y="120.9" width="6.5" height="99.1" style="--d:2.45s;--dl:0.80s"/>
+<rect x="436.6" y="94.3" width="6.5" height="125.7" style="--d:2.70s;--dl:0.53s"/>
+<rect x="445.2" y="89.6" width="6.5" height="130.4" style="--d:2.50s;--dl:0.27s"/>
+<rect x="453.7" y="85.7" width="6.5" height="134.3" style="--d:2.93s;--dl:0.07s"/>
+<rect x="462.2" y="84.3" width="6.5" height="135.7" style="--d:2.94s;--dl:0.67s"/>
+<rect x="470.8" y="127.3" width="6.5" height="92.7" style="--d:2.84s;--dl:0.13s"/>
+<rect x="479.3" y="80.6" width="6.5" height="139.4" style="--d:2.47s;--dl:0.06s"/>
+<rect x="487.9" y="117.0" width="6.5" height="103.0" style="--d:2.42s;--dl:0.57s"/>
+<rect x="496.4" y="75.9" width="6.5" height="144.1" style="--d:2.88s;--dl:0.22s"/>
+<rect x="505.0" y="132.5" width="6.5" height="87.5" style="--d:2.88s;--dl:0.01s"/>
+<rect x="513.5" y="70.2" width="6.5" height="149.8" style="--d:1.59s;--dl:0.81s"/>
+<rect x="522.0" y="73.3" width="6.5" height="146.7" style="--d:2.80s;--dl:0.55s"/>
+<rect x="530.6" y="68.1" width="6.5" height="151.9" style="--d:1.72s;--dl:0.67s"/>
+<rect x="539.1" y="119.9" width="6.5" height="100.1" style="--d:2.83s;--dl:0.77s"/>
+<rect x="547.7" y="112.6" width="6.5" height="107.4" style="--d:2.24s;--dl:0.03s"/>
+<rect x="556.2" y="158.6" width="6.5" height="61.4" style="--d:2.35s;--dl:0.49s"/>
+<rect x="564.8" y="87.6" width="6.5" height="132.4" style="--d:2.37s;--dl:0.14s"/>
+<rect x="573.3" y="141.7" width="6.5" height="78.3" style="--d:2.63s;--dl:0.52s"/>
+<rect x="581.8" y="183.2" width="6.5" height="36.8" style="--d:2.74s;--dl:0.83s"/>
+<rect x="590.4" y="183.5" width="6.5" height="36.5" style="--d:2.27s;--dl:0.38s"/>
+<rect x="598.9" y="119.0" width="6.5" height="101.0" style="--d:1.90s;--dl:0.23s"/>
+<rect x="607.5" y="156.0" width="6.5" height="64.0" style="--d:2.95s;--dl:0.10s"/>
+<rect x="616.0" y="201.1" width="6.5" height="18.9" style="--d:2.39s;--dl:0.89s"/>
+<rect x="624.5" y="163.6" width="6.5" height="56.4" style="--d:2.09s;--dl:0.86s"/>
+<rect x="633.1" y="138.3" width="6.5" height="81.7" style="--d:1.51s;--dl:0.88s"/>
+<rect x="641.6" y="203.7" width="6.5" height="16.3" style="--d:1.88s;--dl:0.84s"/>
+<rect x="650.2" y="181.7" width="6.5" height="38.3" style="--d:2.68s;--dl:0.17s"/>
+<rect x="658.7" y="130.0" width="6.5" height="90.0" style="--d:1.68s;--dl:0.15s"/>
+<rect x="667.2" y="172.3" width="6.5" height="47.7" style="--d:1.94s;--dl:0.54s"/>
+<rect x="675.8" y="121.4" width="6.5" height="98.6" style="--d:2.54s;--dl:0.01s"/>
+<rect x="684.3" y="186.9" width="6.5" height="33.1" style="--d:2.27s;--dl:0.49s"/>
+<rect x="692.9" y="133.3" width="6.5" height="86.7" style="--d:2.17s;--dl:0.08s"/>
+<rect x="701.4" y="182.6" width="6.5" height="37.4" style="--d:2.76s;--dl:0.36s"/>
+<rect x="710.0" y="111.8" width="6.5" height="108.2" style="--d:2.98s;--dl:0.63s"/>
+<rect x="718.5" y="113.6" width="6.5" height="106.4" style="--d:2.38s;--dl:0.31s"/>
+<rect x="727.0" y="75.2" width="6.5" height="144.8" style="--d:2.15s;--dl:0.91s"/>
+<rect x="735.6" y="138.4" width="6.5" height="81.6" style="--d:2.79s;--dl:0.79s"/>
+<rect x="744.1" y="90.7" width="6.5" height="129.3" style="--d:2.11s;--dl:0.14s"/>
+<rect x="752.7" y="61.1" width="6.5" height="158.9" style="--d:1.98s;--dl:0.66s"/>
+<rect x="761.2" y="127.4" width="6.5" height="92.6" style="--d:1.53s;--dl:0.14s"/>
+<rect x="769.8" y="37.0" width="6.5" height="183.0" style="--d:1.68s;--dl:0.90s"/>
+<rect x="778.3" y="80.0" width="6.5" height="140.0" style="--d:2.32s;--dl:0.35s"/>
+<rect x="786.8" y="42.8" width="6.5" height="177.2" style="--d:1.55s;--dl:0.40s"/>
+<rect x="795.4" y="9.3" width="6.5" height="210.7" style="--d:1.69s;--dl:0.65s"/>
+<rect x="803.9" y="64.8" width="6.5" height="155.2" style="--d:1.88s;--dl:0.02s"/>
+<rect x="812.5" y="95.4" width="6.5" height="124.6" style="--d:2.92s;--dl:0.83s"/>
+</svg>
+      <div class="chart__axis"><span class="mo tx-gray">20:00</span><span class="mo tx-gray">22:00</span><span class="mo tx-gray">00:00</span><span class="mo tx-gray">02:00</span><span class="mo tx-gray">04:00</span></div>
+    </figure>
+
+    <div class="ab feed" style="--x:930;--y:470;--w:446">
+      <div class="feed__head"><span class="mo">Feed de transações</span><span class="mo tx-green">● Live</span></div>
+      <div class="feed__scroll">
+        <ol class="feed__list">
+          <li class="txn mo txn--now"><span>01:54:12</span><span>PDV 04</span><span>Bar central</span><span class="r">− R$ 36,00</span><span class="r tx-green">OK</span></li>
+          <li class="txn mo"><span>01:54:09</span><span>Portão A</span><span>Pista · ingresso</span><span class="r">Validado</span><span class="r tx-green">OK</span></li>
+          <li class="txn mo"><span>01:54:05</span><span>Recarga</span><span>Pix</span><span class="r tx-green">+ R$ 100,00</span><span class="r tx-green">OK</span></li>
+          <li class="txn mo"><span>01:54:01</span><span>PDV 11</span><span>Food truck</span><span class="r">− R$ 24,00</span><span class="r tx-green">OK</span></li>
+          <li class="txn mo"><span>01:53:58</span><span>Portão B</span><span>Camarote</span><span class="r">Já usado</span><span class="r tx-red">NEG</span></li>
+          <li class="txn mo"><span>01:53:52</span><span>PDV 02</span><span>Bar pista</span><span class="r">− R$ 18,00</span><span class="r tx-green">OK</span></li>
+          <li class="txn mo"><span>01:53:47</span><span>Recarga</span><span>Cartão</span><span class="r tx-green">+ R$ 50,00</span><span class="r tx-green">OK</span></li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="ab donut" style="--x:930;--y:860;--w:446">
+      <svg class="donut__svg" role="img" aria-label="Consumo por categoria: bebidas 62%, comida 24%, outros 14%" viewBox="0 0 200 200">
+        <path d="M100.0 20.0 A80 80 0 1 1 48.6 161.3" stroke="#0B0B0B" stroke-width="22" fill="none"/>
+        <path d="M44.4 157.5 A80 80 0 0 1 38.7 48.6" stroke="#777777" stroke-width="22" fill="none"/>
+        <path d="M42.5 44.4 A80 80 0 0 1 94.4 20.2" stroke="#B6F90A" stroke-width="22" fill="none"/>
+        <text x="100" y="96" text-anchor="middle" font-family="Space Grotesk" font-weight="700" font-size="34" fill="#0B0B0B" letter-spacing="-1">62%</text>
+        <text x="100" y="118" text-anchor="middle" font-family="IBM Plex Mono" font-size="9" fill="#0B0B0B" letter-spacing="1">BEBIDAS</text>
+      </svg>
+      <div class="stack-12">
+        <span class="mo">Consumo por categoria</span>
+        <div class="mo stack-6"><span>■ Bebidas 62%</span><span class="tx-ink2">■ Comida 24%</span><span>□ Outros 14%</span></div>
+      </div>
+    </div>
+
+    <dl class="ab stats" style="--x:64;--y:1150;--r:64">
+      <div><dt class="mo tx-gray">Caixas abertos</dt><dd>42</dd></div>
+      <div><dt class="mo tx-gray">Caixas conferidos</dt><dd class="tx-green">38 ✓</dd></div>
+      <div><dt class="mo tx-gray">Pulseiras ativas</dt><dd>18.940</dd></div>
+      <div><dt class="mo tx-gray">Leituras na portaria</dt><dd>26.112</dd></div>
+    </dl>
+  </div>
+</section>
+
+<!-- 06 — Contato -->
+<section id="contato" class="sec sec--green contact" style="--sh:1060">
+  <div class="wrap">
+    <div class="ab idx idx--dark" style="--x:64;--y:72;--r:64"><span class="mo">06 — Contato</span><span class="mo">Vamos conversar</span><span class="mo">p. 06</span></div>
+
+    <h2 class="contact__title">
+      <span class="px ab" style="--x:52;--y:150;--fs:180">Seu evento</span>
+      <span class="px ab contact__big" style="--x:240;--y:290;--fs:420;--fsm:300">pulsa</span>
+      <span class="px ab" style="--x:52;--y:640;--fs:180">com a gente.</span>
+    </h2>
+
+    <svg class="deco contact__pulse" aria-hidden="true" viewBox="0 0 1440 80" preserveAspectRatio="none" style="--x:0;--y:600;--w:1440;--hh:80">
+      <polyline points="0,40 18,40 36,41 54,45 72,11 90,72 108,29 126,41 144,40 162,40 180,41 198,40 216,39 234,45 252,11 270,72 288,29 306,41 324,40 342,39 360,40 378,39 396,40 414,45 432,11 450,72 468,29 486,39 504,40 522,41 540,41 558,41 576,41 594,45 612,11 630,72 648,29 666,41 684,40 702,40 720,41 738,40 756,39 774,45 792,11 810,72 828,29 846,39 864,41 882,41 900,41 918,40 936,41 954,45 972,11 990,72 1008,29 1026,40 1044,40 1062,41 1080,40 1098,41 1116,40 1134,45 1152,11 1170,72 1188,29 1206,41 1224,41 1242,39 1260,39 1278,41 1296,39 1314,45 1332,11 1350,72 1368,29 1386,40 1404,40 1422,40 1440,39" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+    </svg>
+
+    <div class="ab contact__row grid12" style="--x:64;--r:64;--y:880">
+      <a class="cta cta--primary-ink contact__cta" href="mailto:[E-MAIL]">Fale com um especialista <span aria-hidden="true">→</span></a>
+      <p class="in contact__copy">Ingressos, cashless e PDV para o seu próximo evento. A gente responde em [PRAZO].</p>
+      <span class="mo contact__mail">Ou escreva para [E-MAIL]</span>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="sec sec--dark footer" style="--sh:520">
+  <div class="wrap">
+    <div class="ab footer__grid grid12" style="--x:64;--y:64;--r:64">
+      <div class="footer__brand">
+        <img src="assets/img/logo-pulso.png" alt="Pulso" width="102" height="34" loading="lazy">
+        <span class="in">A tecnologia por trás dos grandes eventos.</span>
+      </div>
+      <nav class="footer__col footer__col--prod" aria-label="Produto">
+        <span class="mo tx-gray">Produto</span>
+        <a class="in" href="#ecossistema">Ingressos</a><a class="in" href="#ecossistema">Cashless</a><a class="in" href="#ecossistema">PDV</a><a class="in" href="#ecossistema">Recargas</a><a class="in" href="#ecossistema">Gestão</a>
+      </nav>
+      <div class="footer__col footer__col--contact">
+        <span class="mo tx-gray">Contato</span>
+        <span class="in">[E-MAIL]</span><span class="in">[WHATSAPP]</span><a class="in" href="#contato">@pulso.cash</a>
+      </div>
+      <nav class="footer__col footer__col--idx" aria-label="Índice">
+        <span class="mo tx-gray">Índice</span>
+        <a class="mo" href="#topo">01 — Início</a><a class="mo" href="#manifesto">02 — Manifesto</a><a class="mo" href="#ecossistema">03 — Ecossistema</a><a class="mo" href="#experiencia">04 — Experiência</a><a class="mo" href="#operacao">05 — Operação</a>
+      </nav>
+    </div>
+    <span class="px deco footer__ghost" aria-hidden="true" style="--x:30;--b:-120;--fs:430">Pulso</span>
+    <div class="ab footer__base" style="--x:64;--r:64;--b:28">
+      <span class="mo tx-mute">© 2026 Pulso — Todos os direitos reservados</span>
+      <span class="mo tx-mute">Termos · Privacidade</span>
+      <a class="mo tx-green" href="#topo">Voltar ao topo ↑</a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
