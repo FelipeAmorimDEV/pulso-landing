@@ -107,7 +107,7 @@ export function Manifesto() {
           <span className="px ab blend manifesto__small" style={cv({ x: 150, y: 740, fs: 120 })}>para ficar</span>
           <span className="px ab blend" style={cv({ x: 52, y: 860, fs: 236 })}>na fila.</span>
         </h2>
-        <span className="ab strike" aria-hidden="true" style={cv({ x: 520, y: 945, w: 520, hh: 22 })} />
+        <span className="ab strike" aria-hidden="true" style={cv({ x: 355, y: 945, w: 440, hh: 22 })} />
 
         <div className="ab manifesto__body" style={cv({ x: 64, y: 1130 })}>
           <p className="in">Tecnologia boa é a que some. Enquanto o público dança, a Pulso cuida do ingresso, do pagamento e do consumo. Quem organiza acompanha tudo ao vivo.</p>
