@@ -14,7 +14,36 @@ const links = [
 
 export default function Nav() {
   const [open, setOpen] = useState(false);
+  const [active, setActive] = useState<string | null>(null);
   const toggle = useRef<HTMLButtonElement>(null);
+
+  // Scroll spy: marca o link da seção que cruza a linha de 40% da viewport.
+  // Calculado por posição (não IntersectionObserver) para funcionar com os pins do ScrollTrigger.
+  useEffect(() => {
+    const ids = links.map(([, , href]) => href.slice(1));
+    let frame = 0;
+    const update = () => {
+      frame = 0;
+      const line = window.innerHeight * 0.4;
+      let current: string | null = null;
+      for (const id of ids) {
+        const el = document.getElementById(id);
+        if (!el) continue;
+        const r = el.getBoundingClientRect();
+        if (r.top <= line && r.bottom > line) { current = id; break; }
+      }
+      setActive(current);
+    };
+    const onScroll = () => { if (!frame) frame = requestAnimationFrame(update); };
+    update();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    return () => {
+      cancelAnimationFrame(frame);
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
+  }, []);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -38,7 +67,13 @@ export default function Nav() {
         </button>
         <nav className="nav__links" id="nav-links" aria-label="Seções">
           {links.map(([n, label, href]) => (
-            <a key={href} className="mo" href={href} onClick={() => setOpen(false)}>
+            <a
+              key={href}
+              className="mo"
+              href={href}
+              aria-current={active === href.slice(1) ? 'location' : undefined}
+              onClick={() => setOpen(false)}
+            >
               <span className="tx-gray">{n}</span>&nbsp;&nbsp;{label}
             </a>
           ))}
