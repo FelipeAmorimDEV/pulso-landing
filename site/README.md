@@ -27,7 +27,7 @@ Then open http://localhost:8000.
 
 ## Placeholders to fill
 
-`[E-MAIL]`, `[WHATSAPP]`, `[PRAZO]`, `[nome do evento]`. The photos are illustrative stand-ins and should be replaced with event photography.
+`[E-MAIL]`, `[WHATSAPP]`, `[PRAZO]`, `[nome do evento]`.
 
 ## Motion (cinematic layer)
 
