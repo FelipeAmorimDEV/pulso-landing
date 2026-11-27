@@ -6,10 +6,10 @@ export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://pulso.cash
 export const site = {
   name: 'Pulso',
   legalName: 'Pulso Tecnologia para Eventos',
-  title: 'Pulso — Ingressos, cashless NFC e PDV para eventos',
-  shortTitle: 'Pulso — O futuro dos eventos',
+  title: 'Pulso | Ingressos, cashless NFC e PDV para eventos',
+  shortTitle: 'Pulso | O futuro dos eventos',
   description:
-    'A Pulso é a tecnologia por trás dos grandes eventos: venda de ingressos, pagamento cashless com pulseira NFC, recarga via Pix e PDV para bares — tudo numa só plataforma, com operação ao vivo.',
+    'A Pulso é a tecnologia por trás dos grandes eventos: venda de ingressos, pagamento cashless com pulseira NFC, recarga via Pix e PDV para bares, tudo numa só plataforma, com operação ao vivo.',
   keywords: [
     'ingressos para eventos',
     'sistema cashless',
@@ -27,7 +27,7 @@ export const site = {
   locale: 'pt_BR',
   instagram: 'pulso.cash',
   region: { city: 'Petrolina', state: 'PE', country: 'BR' },
-  ogImage: { src: '/img/og-pulso.jpg', width: 1200, height: 630, alt: 'Público de festival sob luzes verdes — Pulso' },
+  ogImage: { src: '/img/og-pulso.jpg', width: 1200, height: 630, alt: 'Público de festival sob luzes verdes em evento da Pulso' },
 } as const;
 
 // --- WhatsApp -------------------------------------------------------------
@@ -98,7 +98,7 @@ export const faq = [
   },
   {
     q: 'Para que tipo de evento a Pulso serve?',
-    a: 'Festivais, shows, festas, eventos corporativos e esportivos — de algumas centenas a dezenas de milhares de pessoas.',
+    a: 'Festivais, shows, festas, eventos corporativos e esportivos, de algumas centenas a dezenas de milhares de pessoas.',
   },
   {
     q: 'Como peço uma proposta?',

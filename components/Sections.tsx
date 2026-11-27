@@ -43,7 +43,7 @@ export function Hero() {
           <span className="mo" style={{ gridColumn: '1/3' }}>[ Pulso® ]</span>
           <span className="mo tx-gray" style={{ gridColumn: '3/6' }}>Tecnologia para eventos ao vivo</span>
           <span className="mo tx-gray" style={{ gridColumn: '6/9' }}>Ingressos / Cashless NFC / PDV</span>
-          <span className="mo tx-gray" style={{ gridColumn: '9/11' }}>Sertão PE — BR · 2026</span>
+          <span className="mo tx-gray" style={{ gridColumn: '9/11' }}>Sertão PE, BR · 2026</span>
         </div>
 
         <h1 className="hero__title" aria-label="O futuro dos eventos começa aqui.">
@@ -92,13 +92,13 @@ export function Manifesto() {
     <section id="manifesto" className="sec sec--paper manifesto" style={cv({ sh: 1320 })} aria-labelledby="manifesto-title">
       <div className="wrap">
         <div className="ab idx idx--dark" style={cv({ x: 64, y: 72, r: 64 })}>
-          <span className="mo">02 — Manifesto</span><span className="mo tx-ink2">Pulso / Filosofia</span><span className="mo tx-ink2">p. 02</span>
+          <span className="mo">02 · Manifesto</span><span className="mo tx-ink2">Pulso / Filosofia</span><span className="mo tx-ink2">p. 02</span>
         </div>
 
         <figure className="ab manifesto__fig" style={cv({ r: -60, y: 250, w: 620 })}>
           <Image src={manifestoImg} alt="Público com as mãos e celulares para cima sob feixes de luz verde em festival" sizes="(min-width: 1180px) 43vw, 100vw" style={cv({ hh: 830 })} />
         </figure>
-        <span className="ab manifesto__cap mo tx-ink2" style={cv({ r: 64, y: 1092 })}>Fig. 01 — Pista principal, {demoEvent.photoTime}</span>
+        <span className="ab manifesto__cap mo tx-ink2" style={cv({ r: 64, y: 1092 })}>Fig. 01 · Pista principal, {demoEvent.photoTime}</span>
 
         <h2 id="manifesto-title" className="manifesto__title" aria-label="Ninguém vai a um festival para ficar na fila.">
           <span className="px ab blend" style={cv({ x: 52, y: 160, fs: 236 })}>Ninguém</span>
@@ -110,7 +110,7 @@ export function Manifesto() {
         <span className="ab strike" aria-hidden="true" style={cv({ x: 520, y: 945, w: 520, hh: 22 })} />
 
         <div className="ab manifesto__body" style={cv({ x: 64, y: 1130 })}>
-          <p className="in">Tecnologia boa é a que some. Enquanto o público dança, a Pulso cuida do ingresso, do pagamento e do consumo — e quem organiza acompanha tudo ao vivo.</p>
+          <p className="in">Tecnologia boa é a que some. Enquanto o público dança, a Pulso cuida do ingresso, do pagamento e do consumo. Quem organiza acompanha tudo ao vivo.</p>
           <div className="tags"><span className="mo">→ Entrada por QR</span><span className="mo">→ Pagamento na pulseira</span><span className="mo">→ Operação ao vivo</span></div>
         </div>
         <aside className="ab manifesto__note" style={cv({ x: 640, y: 1138 })}>
@@ -145,7 +145,7 @@ export function Ecossistema() {
     <section id="ecossistema" className="sec sec--dark eco" style={cv({ sh: 1560 })} aria-labelledby="eco-title">
       <div className="wrap">
         <div className="ab idx" style={cv({ x: 64, y: 72, r: 64 })}>
-          <span className="mo">03 — Ecossistema</span><span className="mo tx-gray">3 produtos · 1 plataforma</span><span className="mo tx-gray">p. 03</span>
+          <span className="mo">03 · Ecossistema</span><span className="mo tx-gray">3 produtos · 1 plataforma</span><span className="mo tx-gray">p. 03</span>
         </div>
 
         <h2 id="eco-title" className="eco__title" aria-label="Um sistema. Um evento. Tudo conectado.">
@@ -164,7 +164,7 @@ export function Ecossistema() {
         <article className="ab card card--dark" style={cv({ x: 64, y: 560, w: 700, hh: 520 })}>
           <span className="px deco ol card__ghost" aria-hidden="true" style={cv({ x: -14, y: -40, fs: 400 })}>01</span>
           <div className="ab card__body" style={cv({ x: 40, y: 40, w: 360 })}>
-            <span className="mo tx-green">01 — Ingressos</span>
+            <span className="mo tx-green">01 · Ingressos</span>
             <h3 className="px" style={cv({ fs: 84 })}>Ingressos</h3>
             <p className="in">Venda, emissão e validação. Do primeiro lote à leitura do QR na portaria.</p>
           </div>
@@ -186,7 +186,7 @@ export function Ecossistema() {
             <rect x="92" y="96" width="36" height="28" rx="6" fill="currentColor" />
           </svg>
           <div className="ab card__body" style={cv({ x: 40, y: 40, w: 300 })}>
-            <span className="mo">02 — Cashless</span>
+            <span className="mo">02 · Cashless</span>
             <h3 className="px" style={cv({ fs: 84 })}>Cashless</h3>
             <p className="in">Pulseiras NFC, carteiras digitais e recargas. Pagar vira um gesto.</p>
           </div>
@@ -201,7 +201,7 @@ export function Ecossistema() {
         <article className="ab card card--paper" style={cv({ x: 300, y: 1220, w: 620, hh: 300 })}>
           <span className="px deco card__ghost card__ghost--ink" aria-hidden="true" style={cv({ r: -20, y: -30, fs: 300 })}>03</span>
           <div className="ab card__body card__body--tight" style={cv({ x: 40, y: 36, w: 300 })}>
-            <span className="mo">03 — PDV</span>
+            <span className="mo">03 · PDV</span>
             <h3 className="px" style={cv({ fs: 72 })}>PDV</h3>
             <p className="in">Vendas rápidas, pagamentos e controle operacional para bares, restaurantes e operações.</p>
           </div>
@@ -219,7 +219,7 @@ export function Experiencia() {
       <div className="wrap">
         <Image className="ab exp__hero" src={palcoImg} alt="Palco de festival com lasers verdes sobre o público" sizes="100vw" style={cv({ x: -1, y: 0, w: 1442, hh: 700 })} />
         <div className="deco exp__fade" aria-hidden="true" style={cv({ x: 0, r: 0, y: 420, hh: 280 })} />
-        <div className="ab exp__idx" style={cv({ x: 64, y: 40, r: 64 })}><span className="mo">04 — Experiência</span><span className="mo tx-gray">Fig. 02 — Palco principal</span></div>
+        <div className="ab exp__idx" style={cv({ x: 64, y: 40, r: 64 })}><span className="mo">04 · Experiência</span><span className="mo tx-gray">Fig. 02 · Palco principal</span></div>
 
         <h2 id="exp-title" className="exp__title" aria-label="Menos fila. Mais festival.">
           <span className="px ab" style={cv({ x: 44, y: 520, fs: 250 })}>Menos fila.</span>
@@ -228,7 +228,7 @@ export function Experiencia() {
 
         <figure className="ab fig exp__fig1" style={cv({ x: 64, y: 980, w: 420 })}>
           <Image src={nfcImg} alt="Pulseira cashless encostando no leitor NFC aceso em verde" sizes="(min-width: 1180px) 30vw, 100vw" style={cv({ hh: 470 })} />
-          <figcaption className="mo tx-gray"><span>Fig. 03 — Pagamento por aproximação</span><span>NFC</span></figcaption>
+          <figcaption className="mo tx-gray"><span>Fig. 03 · Pagamento por aproximação</span><span>NFC</span></figcaption>
         </figure>
         <span className="ab exp__rule" aria-hidden="true" style={cv({ x: 484, y: 980, w: 56 })} />
 
@@ -239,7 +239,7 @@ export function Experiencia() {
 
         <figure className="ab fig exp__fig2" style={cv({ x: 870, y: 1040, w: 640 })}>
           <Image src={barImg} alt="Maquininha PDV com a tela acesa no balcão do bar do evento" sizes="(min-width: 1180px) 45vw, 100vw" style={cv({ hh: 400 })} />
-          <figcaption className="mo tx-gray">Fig. 04 — Bar do palco, PDV 06</figcaption>
+          <figcaption className="mo tx-gray">Fig. 04 · Bar do palco, PDV 06</figcaption>
         </figure>
       </div>
     </section>
@@ -253,7 +253,7 @@ export function Operacao() {
     <section id="operacao" className="sec sec--dark sec--grid ops" style={cv({ sh: 1320 })} aria-labelledby="ops-title">
       <div className="wrap">
         <div className="ab idx" style={cv({ x: 64, y: 72, r: 64 })}>
-          <span className="mo">05 — Tecnologia e controle</span><span className="mo tx-dim">Dados ilustrativos</span><span className="mo tx-gray">p. 05</span>
+          <span className="mo">05 · Tecnologia e controle</span><span className="mo tx-dim">Dados ilustrativos</span><span className="mo tx-gray">p. 05</span>
         </div>
 
         <h2 id="ops-title" className="ops__title" aria-label="Toda a operação. Em um só lugar.">
@@ -325,7 +325,7 @@ export function Perguntas() {
   return (
     <section id="perguntas" className="sec sec--dark faq" aria-labelledby="faq-title">
       <div className="faq__wrap">
-        <div className="idx"><span className="mo">06 — Perguntas frequentes</span><span className="mo tx-gray">Ingressos · Cashless · PDV</span><span className="mo tx-gray">p. 06</span></div>
+        <div className="idx"><span className="mo">06 · Perguntas frequentes</span><span className="mo tx-gray">Ingressos · Cashless · PDV</span><span className="mo tx-gray">p. 06</span></div>
         <div className="faq__grid">
           <h2 id="faq-title" className="px faq__title">Antes de<br /><span className="tx-green">começar.</span></h2>
           <div className="faq__list">
@@ -346,7 +346,7 @@ export function Contato() {
   return (
     <section id="contato" className="sec sec--green contact" style={cv({ sh: 1060 })} aria-labelledby="contact-title">
       <div className="wrap">
-        <div className="ab idx idx--dark" style={cv({ x: 64, y: 72, r: 64 })}><span className="mo">07 — Contato</span><span className="mo">Vamos conversar</span><span className="mo">p. 07</span></div>
+        <div className="ab idx idx--dark" style={cv({ x: 64, y: 72, r: 64 })}><span className="mo">07 · Contato</span><span className="mo">Vamos conversar</span><span className="mo">p. 07</span></div>
 
         <h2 id="contact-title" className="contact__title" aria-label="Seu evento pulsa com a gente.">
           <span className="px ab" style={cv({ x: 52, y: 150, fs: 180 })}>Seu evento</span>
@@ -386,20 +386,29 @@ export function Footer() {
           </nav>
           <div className="footer__col footer__col--contact">
             <span className="mo tx-gray">Contato</span>
-            <a className="in" href={whatsappLink()} target="_blank" rel="noopener noreferrer">WhatsApp {WHATSAPP_DISPLAY}</a>
-            <a className="in" href={`https://www.instagram.com/${site.instagram}/`} target="_blank" rel="noopener noreferrer">@{site.instagram}</a>
-            <span className="in tx-gray">{site.region.city} — {site.region.state}</span>
+            <a className="footer__contact" href={whatsappLink()} target="_blank" rel="noopener noreferrer">
+              <span className="mo footer__contact-k">WhatsApp</span>
+              <span className="in footer__contact-v">{WHATSAPP_DISPLAY}</span>
+            </a>
+            <a className="footer__contact" href={`https://www.instagram.com/${site.instagram}/`} target="_blank" rel="noopener noreferrer">
+              <span className="mo footer__contact-k">Instagram</span>
+              <span className="in footer__contact-v">@{site.instagram}</span>
+            </a>
+            <div className="footer__contact">
+              <span className="mo footer__contact-k">Base</span>
+              <span className="in footer__contact-v footer__city"><i aria-hidden="true" />{site.region.city} ({site.region.state}), Brasil</span>
+            </div>
           </div>
           <nav className="footer__col footer__col--idx" aria-label="Índice">
             <span className="mo tx-gray">Índice</span>
-            {[['#topo', '01 — Início'], ['#manifesto', '02 — Manifesto'], ['#ecossistema', '03 — Ecossistema'], ['#experiencia', '04 — Experiência'], ['#operacao', '05 — Operação'], ['#perguntas', '06 — Perguntas']].map(([h, t]) => (
+            {[['#topo', '01 · Início'], ['#manifesto', '02 · Manifesto'], ['#ecossistema', '03 · Ecossistema'], ['#experiencia', '04 · Experiência'], ['#operacao', '05 · Operação'], ['#perguntas', '06 · Perguntas']].map(([h, t]) => (
               <a key={h} className="mo" href={h}>{t}</a>
             ))}
           </nav>
         </div>
         <span className="px deco footer__ghost" aria-hidden="true" style={cv({ x: 30, b: -120, fs: 430 })}>Pulso</span>
         <div className="ab footer__base" style={cv({ x: 64, r: 64, b: 28 })}>
-          <span className="mo tx-mute">© {year} Pulso — Todos os direitos reservados</span>
+          <span className="mo tx-mute">© {year} Pulso. Todos os direitos reservados</span>
           <span className="mo tx-mute">Termos · Privacidade</span>
           <a className="mo tx-green" href="#topo">Voltar ao topo ↑</a>
         </div>
