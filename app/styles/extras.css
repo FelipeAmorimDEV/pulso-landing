@@ -1,0 +1,58 @@
+/* ==========================================================================
+   Partes adicionadas na versão Next.js: perguntas frequentes, botão do
+   WhatsApp e 404. Seguem os tokens de styles.css.
+   ========================================================================== */
+
+/* 06 — Perguntas (layout em fluxo, também no desktop) */
+.faq { height: auto; border-top: 1px solid var(--line-3); }
+.faq__wrap { max-width: var(--maxw); margin: 0 auto; padding: calc(72 * var(--u)) var(--margin) calc(120 * var(--u)); }
+.faq__grid {
+  display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 48px; margin-top: calc(80 * var(--u));
+}
+.faq__title { font-size: calc(112 * var(--u)); white-space: normal; }
+.faq__list { border-top: 1px solid var(--line-2); }
+.faq__item { border-bottom: 1px solid var(--line-2); }
+.faq__item summary {
+  display: grid; grid-template-columns: 40px 1fr 24px; align-items: baseline; gap: 12px;
+  padding: 22px 0; cursor: pointer; list-style: none;
+}
+.faq__item summary::-webkit-details-marker { display: none; }
+.faq__q { font-family: var(--f-display); font-weight: 500; font-size: 22px; letter-spacing: -.02em; line-height: 1.2; }
+.faq__icon { font-family: var(--f-mono); color: var(--green); font-size: 20px; text-align: right; transition: transform .3s; }
+.faq__item[open] .faq__icon { transform: rotate(45deg); }
+.faq__item summary:hover .faq__q { color: var(--green); }
+.faq__item p { padding: 0 36px 24px 52px; color: var(--soft); font-size: 16px; line-height: 1.6; max-width: 640px; }
+
+@media (max-width: 1179px) {
+  .faq__wrap { padding: 72px var(--margin) 88px; }
+  .faq__grid { grid-template-columns: 1fr; gap: 32px; margin-top: 40px; }
+  .faq__title { font-size: clamp(56px, 14vw, 112px); }
+  .faq__q { font-size: 19px; }
+  .faq__item p { padding: 0 0 22px 52px; }
+}
+
+/* Botão flutuante do WhatsApp */
+.wa-float {
+  position: fixed; right: 20px; bottom: 20px; z-index: 120;
+  display: inline-flex; align-items: center; gap: 10px;
+  height: 56px; padding: 0 20px 0 16px; border-radius: 999px;
+  background: var(--green); color: var(--black);
+  box-shadow: 0 0 0 2px var(--black), 0 10px 30px rgba(0, 0, 0, .35);
+  opacity: 0; visibility: hidden; transform: translateY(16px);
+  transition: opacity .35s, visibility .35s, transform .35s, background .25s;
+}
+.wa-float[data-show] { opacity: 1; visibility: visible; transform: none; }
+.wa-float:hover { color: var(--black); background: var(--paper); }
+.motion.is-loading .wa-float { visibility: hidden; }
+@media (max-width: 640px) {
+  .wa-float { right: 16px; bottom: 16px; width: 56px; padding: 0; justify-content: center; }
+  .wa-float .mo { display: none; }
+}
+
+/* 404 */
+.notfound {
+  min-height: 100vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start;
+  gap: 28px; padding: 0 var(--margin);
+}
+.notfound .px { font-size: clamp(64px, 12vw, 180px); white-space: normal; }
