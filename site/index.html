@@ -10,10 +10,33 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=Inter:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/motion.css">
+<script>
+  // Movimento só quando o usuário não pediu redução; libera o conteúdo se os scripts falharem.
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('motion', 'is-loading');
+    setTimeout(function () { document.documentElement.classList.remove('is-loading'); }, 4000);
+  }
+</script>
+<script src="vendor/gsap.min.js" defer></script>
+<script src="vendor/ScrollTrigger.min.js" defer></script>
+<script src="vendor/SplitText.min.js" defer></script>
+<script src="vendor/DrawSVGPlugin.min.js" defer></script>
+<script src="vendor/lenis.min.js" defer></script>
 <script src="js/main.js" defer></script>
+<script src="js/motion.js" defer></script>
+<script type="module" src="js/hero-gl.js"></script>
 </head>
 <body>
 <a class="skip mo" href="#topo">Pular para o conteúdo</a>
+
+<!-- Preloader (só com movimento ativo) -->
+<div class="loader" aria-hidden="true" data-loader>
+  <div class="loader__top mo"><span>[ Pulso® ]</span><span class="tx-gray">Sincronizando sistema</span></div>
+  <div class="loader__count px" data-loader-count>000</div>
+  <div class="loader__bar"><span data-loader-bar></span></div>
+  <div class="loader__bottom mo"><span class="tx-green">● 128 bpm</span><span class="tx-gray">Ingressos / Cashless / PDV</span></div>
+</div>
 
 <!-- Navegação fixa -->
 <header class="nav" data-nav>
@@ -34,6 +57,7 @@
 <main>
 <!-- 01 — Hero -->
 <section id="topo" class="sec sec--dark hero" style="--sh:980">
+  <canvas class="hero__gl" aria-hidden="true" data-hero-gl></canvas>
   <div class="wrap">
     <svg class="deco hero__rings" aria-hidden="true" viewBox="0 0 1100 1100" style="--r:-640;--y:-330;--w:1100;--hh:1100">
       <g fill="none" stroke="currentColor" stroke-width="1">

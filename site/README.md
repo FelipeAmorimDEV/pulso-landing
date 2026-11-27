@@ -28,3 +28,12 @@ Then open http://localhost:8000.
 ## Placeholders to fill
 
 `[E-MAIL]`, `[WHATSAPP]`, `[PRAZO]`, `[nome do evento]`. The photos are illustrative stand-ins and should be replaced with event photography.
+
+## Motion (cinematic layer)
+
+- `js/motion.js`: GSAP + ScrollTrigger + SplitText + DrawSVG scenes, Lenis smooth scroll, preloader, live transaction feed
+- `js/hero-gl.js`: Three.js hero (rings at 128 bpm, particle field, mouse parallax, scroll-driven camera)
+- `css/motion.css`: preloader, film grain, states that only apply while motion is on
+- `vendor/`: GSAP 3.13 (standard no-charge license), Three.js r170 (MIT), Lenis 1.1 (MIT), served locally instead of from a CDN
+
+Everything is skipped when the visitor has "reduce motion" turned on. Without WebGL, the SVG rings stay.

@@ -1,0 +1,69 @@
+/* ==========================================================================
+   Pulso — camada cinematográfica (GSAP + ScrollTrigger + Three.js + Lenis)
+   Tudo aqui só vale com html.motion (sem prefers-reduced-motion).
+   ========================================================================== */
+
+/* Lenis ----------------------------------------------------------------- */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-stopped { overflow: hidden; }
+
+/* Preloader ------------------------------------------------------------- */
+.loader { display: none; }
+.motion .loader {
+  position: fixed; inset: 0; z-index: 200;
+  display: flex; flex-direction: column; justify-content: space-between;
+  padding: 28px var(--margin);
+  background: var(--black); color: var(--paper);
+  clip-path: inset(0 0 0 0);
+}
+.loader__top, .loader__bottom { display: flex; justify-content: space-between; gap: 16px; }
+.loader__count {
+  font-size: clamp(120px, 26vw, 380px);
+  font-variant-numeric: tabular-nums;
+  align-self: flex-end;
+  color: var(--paper);
+}
+.loader__bar { height: 2px; background: #1c1c1c; overflow: hidden; }
+.loader__bar span { display: block; height: 100%; width: 100%; background: var(--green); transform: scaleX(0); transform-origin: left; }
+
+/* Antes do intro: esconde o que vai entrar */
+.motion.is-loading .hero__title,
+.motion.is-loading .hero__meta,
+.motion.is-loading .hero__lead,
+.motion.is-loading .hero__scroll,
+.motion.is-loading .hero__freq,
+.motion.is-loading .nav { visibility: hidden; }
+
+/* Three.js -------------------------------------------------------------- */
+.hero__gl {
+  position: absolute; inset: 0; width: 100%; height: 100%;
+  display: block; pointer-events: none; opacity: 0;
+}
+.has-gl .hero__gl { opacity: 1; transition: opacity 1.2s ease; }
+.has-gl .hero__rings { opacity: 0; }
+.hero .wrap { z-index: 1; }
+
+/* SplitText: caracteres em 3D */
+.motion .hero__title .px { perspective: 900px; }
+.motion .word { display: inline-block; white-space: nowrap; }
+.motion .char { display: inline-block; will-change: transform; transform-origin: 50% 100%; backface-visibility: hidden; }
+
+/* Feed ao vivo: nova linha entra destacada */
+.txn--flash { background: rgba(182, 249, 10, .08); }
+
+/* Grão de filme sutil por cima de tudo */
+.motion body::after {
+  content: ""; position: fixed; inset: -50%; z-index: 150; pointer-events: none;
+  opacity: .055; mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  animation: grain 1s steps(6) infinite;
+}
+@keyframes grain {
+  0% { transform: translate(0, 0); } 20% { transform: translate(-4%, 3%); } 40% { transform: translate(3%, -2%); }
+  60% { transform: translate(-2%, -4%); } 80% { transform: translate(4%, 2%); } 100% { transform: translate(0, 0); }
+}
+
+/* GSAP controla o transform dos CTAs (efeito magnético) */
+.motion .cta { transition: background .25s, color .25s; }
+.motion .cta:hover { transform: none; }
